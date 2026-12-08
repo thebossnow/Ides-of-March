@@ -2,7 +2,7 @@ py-clob-client>=0.21.0
 py_clob_client_v2>=1.0.0
 python-dotenv>=1.0.0
 requests>=2.31.0
-web3==7.12.1
+web3==7.15.0
 schedule>=1.2.0
 python-dateutil>=2.8.2
 numpy
